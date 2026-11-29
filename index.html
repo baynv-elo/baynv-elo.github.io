@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thẻ sinh viên số</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+            --color-primary: #2563eb;
+            --color-primary-dark: #1d4ed8;
+        }
+    </style>
+</head>
+<body class="bg-slate-100 flex items-center justify-center p-4 font-sans">
+    <main>
+        <article class="bg-white w-full p-6 rounded-2xl border border-slate-200 shadow-lg text-center">
+            <img class="w-24 h-24 mx-auto rounded-full bg-slate-100 border-2 border-primary shadow-lg" src="./assets/images/ava.png" alt="Avatar">
+            <h1 class="mt-4 text-xl font-bold text-slate-800">Nguyễn Văn Bảy</h1>
+            <p class="text-sm font-medium text-primary">Khoa học máy tính - Khoá 2026</p>
+            <p class="mt-4 text-sm text-slate-600 text-center leading-relaxed">Đam mê thiết kế giao diện web tối giản, rõ ràng, thân thiện với người dùng</p>
+
+            <h2 class="mt-5 text-xs font-semibold uppercase text-slate-400 text-left">Kỹ năng đang học:</h2>
+            <ul class="space-y-0.5 text-xs text-slate-700 text-left">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>TailwindCSS</li>
+            </ul>
+
+            <button id="greetBtn" class="mt-6 bg-primary text-white px-4 py-2.5 rounded-xl text-sm">Gửi lời chào</button>
+        </article>
+    </main>
+    <script>
+        const greetBtn = document.getElementById('greetBtn');
+
+        greetBtn.addEventListener('click', () => {
+            alert("Xin chào!");
+        })
+    </script>
+</body>
+</html>
